@@ -1,0 +1,9 @@
+10 moves | random | win 0.0% | targets/move 0.92
+10 moves | clear  | win 1.6% | targets/move 2.00
+10 moves | goal   | win 1.0% | targets/move 2.33
+15 moves | random | win 0.0% | targets/move 0.90
+15 moves | clear  | win 4.6% | targets/move 1.75
+15 moves | goal   | win 7.0% | targets/move 1.97
+20 moves | random | win 0.2% | targets/move 0.90
+20 moves | clear  | win 11.6% | targets/move 1.63
+20 moves | goal   | win 16.6% | targets/move 1.77
